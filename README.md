@@ -1,4 +1,4 @@
-# Hola, soy Isias Gamez Salinas
+# Hola, soy Isaias Gamez Salinas
 
 ### Basic Software Developer
 
